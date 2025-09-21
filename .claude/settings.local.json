@@ -1,7 +1,9 @@
 {
   "permissions": {
     "allow": [
-      "Bash(docker run:*)"
+      "Bash(docker run:*)",
+      "Bash(git commit:*)",
+      "Bash(git add:*)"
     ],
     "deny": [],
     "ask": []
