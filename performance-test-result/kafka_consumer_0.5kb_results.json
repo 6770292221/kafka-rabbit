@@ -1,0 +1,16 @@
+{
+  "broker": "Kafka",
+  "test_type": "Consumer",
+  "duration": 278.6229829788208,
+  "consumer_throughput_msg_per_sec": 358.90793692206427,
+  "message_size_kb": 0.5,
+  "total_messages_processed": 100000,
+  "num_consumers": 4,
+  "consumer_breakdown": {
+    "Consumer-1": 24816,
+    "Consumer-2": 25033,
+    "Consumer-4": 25105,
+    "Consumer-3": 25046
+  },
+  "timestamp": 1758566096.7306612
+}

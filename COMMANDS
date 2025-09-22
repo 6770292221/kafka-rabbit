@@ -1,0 +1,56 @@
+1. เคลียร์ Background Processes
+
+  ps aux | grep python | grep -E "(consumer|Worker|kafka)" | awk '{print 
+  $2}' | xargs kill -9
+
+  2. เคลียร์ RabbitMQ Queue
+
+  docker exec rabbitmq-management rabbitmqctl purge_queue task_queue
+
+  เช็คว่าว่าง:
+  # ดู RabbitMQ Management UI: http://localhost:15672
+  # หรือเช็คจาก command line
+  docker exec rabbitmq-management rabbitmqctl list_queues
+
+  3. เคลียร์ Kafka Topic
+
+ # ลบ consumer group เก่า
+  docker exec -it kafka-server kafka-consumer-groups.sh \
+  --bootstrap-server localhost:9092 \
+  --delete \
+  --group performance-test-group
+
+
+  # ลบ topic เก่า
+docker exec -it kafka-server kafka-topics.sh \
+  --bootstrap-server localhost:9092 \
+  --delete \
+  --topic my-topic
+
+  # สร้าง topic ใหม่
+docker exec -it kafka-server kafka-topics.sh \
+  --bootstrap-server localhost:9092 \
+  --create \
+  --topic my-topic \
+  --partitions 4 \
+  --replication-factor 1
+
+
+Kafka:
+
+// เช็ค Kafka topic:
+docker exec -it kafka-server kafka-topics.sh \
+  --bootstrap-server localhost:9092 \
+  --describe \
+  --topic my-topic
+
+// เช็ค consumer group:
+docker exec -it kafka-server kafka-consumer-groups.sh \
+  --bootstrap-server localhost:9092 \
+  --list
+
+// ดู lag ของ group
+  docker exec -it kafka-server kafka-consumer-groups.sh \
+  --bootstrap-server localhost:9092 \
+  --describe \
+  --group performance-test-group
