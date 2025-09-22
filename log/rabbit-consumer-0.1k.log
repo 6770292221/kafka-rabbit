@@ -1,0 +1,193 @@
+(venv) imaikungki@imaikungkis-MacBook-Pro rabbitMQ % python rabbit/consumer_performance.py --size 0.1 --messages 100000
+--- Starting 4 RabbitMQ Consumer Workers ---
+Expected message size: 0.1 KB
+Expected messages: 100,000
+🔹 CONSUMER [Consumer-1] Starting consumer for 0.1KB messages...
+Started Consumer-1
+🔹 CONSUMER [Consumer-2] Starting consumer for 0.1KB messages...
+Started Consumer-2
+🔹 CONSUMER [Consumer-3] Starting consumer for 0.1KB messages...
+Started Consumer-3
+🔹 CONSUMER [Consumer-4] Starting consumer for 0.1KB messages...
+Started Consumer-4
+🔹 CONSUMER [Consumer-3] Ready and waiting for messages...
+🔹 CONSUMER [Consumer-1] Ready and waiting for messages...
+🔹 CONSUMER [Consumer-4] Ready and waiting for messages...
+🔹 CONSUMER [Consumer-2] Ready and waiting for messages...
+🔹 CONSUMER [Consumer-4] Ready to consume messages
+🔹 CONSUMER [Consumer-1] Ready to consume messages
+🔹 CONSUMER [Consumer-3] Ready to consume messages
+🔹 CONSUMER [Consumer-2] Ready to consume messages
+⏱️  CONSUME PHASE: Started timing consumer performance...
+Progress: 361/100,000 | Rate: 1990.73 msg/sec
+Progress: 2,724/100,000 | Rate: 2305.68 msg/sec
+🔹 CONSUME [Consumer-2] Processed 1,000 | Total: 3,990 | Rate: 2336.16 msg/sec
+🔹 CONSUME [Consumer-4] Processed 1,000 | Total: 3,998 | Rate: 2337.43 msg/sec
+🔹 CONSUME [Consumer-3] Processed 1,000 | Total: 4,003 | Rate: 2337.22 msg/sec
+🔹 CONSUME [Consumer-1] Processed 1,000 | Total: 4,012 | Rate: 2338.35 msg/sec
+Progress: 5,113/100,000 | Rate: 2340.46 msg/sec
+Progress: 7,280/100,000 | Rate: 2282.35 msg/sec
+🔹 CONSUME [Consumer-2] Processed 2,000 | Total: 7,983 | Rate: 2240.70 msg/sec
+🔹 CONSUME [Consumer-4] Processed 2,000 | Total: 7,991 | Rate: 2239.91 msg/sec
+🔹 CONSUME [Consumer-1] Processed 2,000 | Total: 8,011 | Rate: 2238.17 msg/sec
+🔹 CONSUME [Consumer-3] Processed 2,000 | Total: 8,015 | Rate: 2237.44 msg/sec
+Progress: 9,057/100,000 | Rate: 2161.56 msg/sec
+Progress: 10,998/100,000 | Rate: 2118.74 msg/sec
+🔹 CONSUME [Consumer-4] Processed 3,000 | Total: 11,992 | Rate: 2096.28 msg/sec
+🔹 CONSUME [Consumer-2] Processed 3,000 | Total: 11,996 | Rate: 2096.29 msg/sec
+🔹 CONSUME [Consumer-1] Processed 3,000 | Total: 12,004 | Rate: 2096.17 msg/sec
+🔹 CONSUME [Consumer-3] Processed 3,000 | Total: 12,008 | Rate: 2096.33 msg/sec
+Progress: 12,855/100,000 | Rate: 2075.10 msg/sec
+Progress: 14,828/100,000 | Rate: 2060.86 msg/sec
+🔹 CONSUME [Consumer-3] Processed 4,000 | Total: 15,991 | Rate: 2050.37 msg/sec
+🔹 CONSUME [Consumer-4] Processed 4,000 | Total: 15,998 | Rate: 2050.27 msg/sec
+🔹 CONSUME [Consumer-2] Processed 4,000 | Total: 16,002 | Rate: 2050.36 msg/sec
+🔹 CONSUME [Consumer-1] Processed 4,000 | Total: 16,011 | Rate: 2049.86 msg/sec
+Progress: 16,688/100,000 | Rate: 2035.51 msg/sec
+Progress: 18,493/100,000 | Rate: 2009.49 msg/sec
+🔹 CONSUME [Consumer-2] Processed 5,000 | Total: 19,985 | Rate: 2003.37 msg/sec
+🔹 CONSUME [Consumer-3] Processed 5,000 | Total: 19,985 | Rate: 2003.36 msg/sec
+🔹 CONSUME [Consumer-4] Processed 5,000 | Total: 20,007 | Rate: 2003.26 msg/sec
+🔹 CONSUME [Consumer-1] Processed 5,000 | Total: 20,023 | Rate: 2003.20 msg/sec
+Progress: 20,434/100,000 | Rate: 2002.54 msg/sec
+Progress: 22,256/100,000 | Rate: 1986.35 msg/sec
+🔹 CONSUME [Consumer-2] Processed 6,000 | Total: 23,975 | Rate: 1985.03 msg/sec
+🔹 CONSUME [Consumer-3] Processed 6,000 | Total: 23,997 | Rate: 1985.11 msg/sec
+🔹 CONSUME [Consumer-1] Processed 6,000 | Total: 24,005 | Rate: 1985.17 msg/sec
+🔹 CONSUME [Consumer-4] Processed 6,000 | Total: 24,025 | Rate: 1985.35 msg/sec
+Progress: 24,207/100,000 | Rate: 1983.23 msg/sec
+Progress: 26,112/100,000 | Rate: 1977.16 msg/sec
+Progress: 27,964/100,000 | Rate: 1968.11 msg/sec
+🔹 CONSUME [Consumer-2] Processed 7,000 | Total: 27,969 | Rate: 1968.02 msg/sec
+🔹 CONSUME [Consumer-3] Processed 7,000 | Total: 27,989 | Rate: 1967.72 msg/sec
+🔹 CONSUME [Consumer-1] Processed 7,000 | Total: 28,001 | Rate: 1967.66 msg/sec
+🔹 CONSUME [Consumer-4] Processed 7,000 | Total: 28,040 | Rate: 1967.13 msg/sec
+Progress: 29,887/100,000 | Rate: 1964.99 msg/sec
+Progress: 31,748/100,000 | Rate: 1958.41 msg/sec
+🔹 CONSUME [Consumer-2] Processed 8,000 | Total: 31,956 | Rate: 1959.04 msg/sec
+🔹 CONSUME [Consumer-3] Processed 8,000 | Total: 31,989 | Rate: 1959.16 msg/sec
+🔹 CONSUME [Consumer-1] Processed 8,000 | Total: 32,009 | Rate: 1959.28 msg/sec
+🔹 CONSUME [Consumer-4] Processed 8,000 | Total: 32,045 | Rate: 1959.47 msg/sec
+Progress: 33,640/100,000 | Rate: 1953.94 msg/sec
+Progress: 35,557/100,000 | Rate: 1951.71 msg/sec
+🔹 CONSUME [Consumer-2] Processed 9,000 | Total: 35,961 | Rate: 1950.11 msg/sec
+🔹 CONSUME [Consumer-3] Processed 9,000 | Total: 35,982 | Rate: 1949.88 msg/sec
+🔹 CONSUME [Consumer-1] Processed 9,000 | Total: 36,010 | Rate: 1949.81 msg/sec
+🔹 CONSUME [Consumer-4] Processed 9,000 | Total: 36,046 | Rate: 1950.02 msg/sec
+Progress: 37,408/100,000 | Rate: 1946.46 msg/sec
+Progress: 39,166/100,000 | Rate: 1936.99 msg/sec
+🔹 CONSUME [Consumer-2] Processed 10,000 | Total: 39,956 | Rate: 1942.62 msg/sec
+🔹 CONSUME [Consumer-3] Processed 10,000 | Total: 39,996 | Rate: 1942.64 msg/sec
+🔹 CONSUME [Consumer-1] Processed 10,000 | Total: 40,004 | Rate: 1942.74 msg/sec
+🔹 CONSUME [Consumer-4] Processed 10,000 | Total: 40,045 | Rate: 1942.85 msg/sec
+Progress: 41,178/100,000 | Rate: 1940.07 msg/sec
+Progress: 43,062/100,000 | Rate: 1937.24 msg/sec
+🔹 CONSUME [Consumer-2] Processed 11,000 | Total: 43,954 | Rate: 1935.72 msg/sec
+🔹 CONSUME [Consumer-3] Processed 11,000 | Total: 43,994 | Rate: 1935.90 msg/sec
+🔹 CONSUME [Consumer-1] Processed 11,000 | Total: 44,002 | Rate: 1935.96 msg/sec
+🔹 CONSUME [Consumer-4] Processed 11,000 | Total: 44,048 | Rate: 1935.98 msg/sec
+Progress: 44,949/100,000 | Rate: 1934.65 msg/sec
+Progress: 46,853/100,000 | Rate: 1933.33 msg/sec
+🔹 CONSUME [Consumer-2] Processed 12,000 | Total: 47,951 | Rate: 1929.83 msg/sec
+🔹 CONSUME [Consumer-3] Processed 12,000 | Total: 47,991 | Rate: 1929.84 msg/sec
+🔹 CONSUME [Consumer-1] Processed 12,000 | Total: 47,999 | Rate: 1929.83 msg/sec
+🔹 CONSUME [Consumer-4] Processed 12,000 | Total: 48,060 | Rate: 1929.76 msg/sec
+Progress: 48,813/100,000 | Rate: 1934.33 msg/sec
+Progress: 50,633/100,000 | Rate: 1929.60 msg/sec
+🔹 CONSUME [Consumer-2] Processed 13,000 | Total: 51,955 | Rate: 1926.35 msg/sec
+🔹 CONSUME [Consumer-3] Processed 13,000 | Total: 51,988 | Rate: 1925.83 msg/sec
+🔹 CONSUME [Consumer-1] Processed 13,000 | Total: 51,992 | Rate: 1925.81 msg/sec
+🔹 CONSUME [Consumer-4] Processed 13,000 | Total: 52,066 | Rate: 1925.83 msg/sec
+Progress: 52,442/100,000 | Rate: 1924.80 msg/sec
+Progress: 54,088/100,000 | Rate: 1914.91 msg/sec
+Progress: 55,825/100,000 | Rate: 1908.49 msg/sec
+🔹 CONSUME [Consumer-2] Processed 14,000 | Total: 55,950 | Rate: 1908.49 msg/sec
+🔹 CONSUME [Consumer-3] Processed 14,000 | Total: 55,976 | Rate: 1908.42 msg/sec
+🔹 CONSUME [Consumer-1] Processed 14,000 | Total: 55,996 | Rate: 1908.31 msg/sec
+🔹 CONSUME [Consumer-4] Processed 14,000 | Total: 56,076 | Rate: 1906.99 msg/sec
+Progress: 57,620/100,000 | Rate: 1904.69 msg/sec
+Progress: 59,226/100,000 | Rate: 1894.95 msg/sec
+🔹 CONSUME [Consumer-2] Processed 15,000 | Total: 59,944 | Rate: 1895.33 msg/sec
+🔹 CONSUME [Consumer-3] Processed 15,000 | Total: 59,979 | Rate: 1895.54 msg/sec
+🔹 CONSUME [Consumer-1] Processed 15,000 | Total: 59,999 | Rate: 1895.44 msg/sec
+🔹 CONSUME [Consumer-4] Processed 15,000 | Total: 60,079 | Rate: 1894.76 msg/sec
+Progress: 60,967/100,000 | Rate: 1890.07 msg/sec
+Progress: 62,507/100,000 | Rate: 1879.41 msg/sec
+🔹 CONSUME [Consumer-2] Processed 16,000 | Total: 63,958 | Rate: 1871.08 msg/sec
+🔹 CONSUME [Consumer-3] Processed 16,000 | Total: 63,970 | Rate: 1870.91 msg/sec
+🔹 CONSUME [Consumer-1] Processed 16,000 | Total: 63,998 | Rate: 1870.59 msg/sec
+Progress: 64,064/100,000 | Rate: 1869.92 msg/sec
+🔹 CONSUME [Consumer-4] Processed 16,000 | Total: 64,072 | Rate: 1869.86 msg/sec
+Progress: 65,784/100,000 | Rate: 1865.43 msg/sec
+Progress: 67,349/100,000 | Rate: 1856.89 msg/sec
+🔹 CONSUME [Consumer-3] Processed 17,000 | Total: 67,959 | Rate: 1857.19 msg/sec
+🔹 CONSUME [Consumer-2] Processed 17,000 | Total: 67,963 | Rate: 1857.16 msg/sec
+🔹 CONSUME [Consumer-1] Processed 17,000 | Total: 67,995 | Rate: 1856.75 msg/sec
+🔹 CONSUME [Consumer-4] Processed 17,000 | Total: 68,082 | Rate: 1855.83 msg/sec
+Progress: 69,104/100,000 | Rate: 1854.12 msg/sec
+Progress: 70,754/100,000 | Rate: 1848.72 msg/sec
+🔹 CONSUME [Consumer-3] Processed 18,000 | Total: 71,963 | Rate: 1841.76 msg/sec
+🔹 CONSUME [Consumer-2] Processed 18,000 | Total: 71,975 | Rate: 1841.70 msg/sec
+🔹 CONSUME [Consumer-1] Processed 18,000 | Total: 71,984 | Rate: 1841.39 msg/sec
+🔹 CONSUME [Consumer-4] Processed 18,000 | Total: 72,081 | Rate: 1841.45 msg/sec
+Progress: 72,283/100,000 | Rate: 1840.45 msg/sec
+Progress: 73,873/100,000 | Rate: 1834.03 msg/sec
+Progress: 75,622/100,000 | Rate: 1831.95 msg/sec
+🔹 CONSUME [Consumer-3] Processed 19,000 | Total: 75,965 | Rate: 1833.77 msg/sec
+🔹 CONSUME [Consumer-1] Processed 19,000 | Total: 75,965 | Rate: 1833.76 msg/sec
+🔹 CONSUME [Consumer-2] Processed 19,000 | Total: 75,994 | Rate: 1833.68 msg/sec
+🔹 CONSUME [Consumer-4] Processed 19,000 | Total: 76,078 | Rate: 1833.61 msg/sec
+Progress: 77,344/100,000 | Rate: 1829.13 msg/sec
+Progress: 79,176/100,000 | Rate: 1829.09 msg/sec
+🔹 CONSUME [Consumer-3] Processed 20,000 | Total: 79,945 | Rate: 1830.17 msg/sec
+🔹 CONSUME [Consumer-1] Processed 20,000 | Total: 79,969 | Rate: 1829.84 msg/sec
+🔹 CONSUME [Consumer-2] Processed 20,000 | Total: 79,998 | Rate: 1830.02 msg/sec
+🔹 CONSUME [Consumer-4] Processed 20,000 | Total: 80,089 | Rate: 1830.47 msg/sec
+Progress: 81,042/100,000 | Rate: 1829.90 msg/sec
+Progress: 82,768/100,000 | Rate: 1827.52 msg/sec
+🔹 CONSUME [Consumer-3] Processed 21,000 | Total: 83,931 | Rate: 1818.94 msg/sec
+🔹 CONSUME [Consumer-1] Processed 21,000 | Total: 83,967 | Rate: 1818.64 msg/sec
+🔹 CONSUME [Consumer-2] Processed 21,000 | Total: 84,012 | Rate: 1818.26 msg/sec
+🔹 CONSUME [Consumer-4] Processed 21,000 | Total: 84,090 | Rate: 1817.91 msg/sec
+Progress: 84,165/100,000 | Rate: 1818.05 msg/sec
+Progress: 85,522/100,000 | Rate: 1808.16 msg/sec
+Progress: 86,785/100,000 | Rate: 1796.70 msg/sec
+🔹 CONSUME [Consumer-3] Processed 22,000 | Total: 87,923 | Rate: 1792.99 msg/sec
+🔹 CONSUME [Consumer-1] Processed 22,000 | Total: 87,965 | Rate: 1792.95 msg/sec
+🔹 CONSUME [Consumer-2] Processed 22,000 | Total: 88,026 | Rate: 1792.57 msg/sec
+🔹 CONSUME [Consumer-4] Processed 22,000 | Total: 88,090 | Rate: 1792.65 msg/sec
+Progress: 88,391/100,000 | Rate: 1792.83 msg/sec
+Progress: 90,105/100,000 | Rate: 1791.15 msg/sec
+Progress: 91,724/100,000 | Rate: 1787.72 msg/sec
+🔹 CONSUME [Consumer-3] Processed 23,000 | Total: 91,916 | Rate: 1786.52 msg/sec
+🔹 CONSUME [Consumer-1] Processed 23,000 | Total: 91,976 | Rate: 1786.65 msg/sec
+🔹 CONSUME [Consumer-2] Processed 23,000 | Total: 92,016 | Rate: 1786.79 msg/sec
+🔹 CONSUME [Consumer-4] Processed 23,000 | Total: 92,092 | Rate: 1787.13 msg/sec
+Progress: 93,508/100,000 | Rate: 1787.57 msg/sec
+Progress: 95,310/100,000 | Rate: 1787.83 msg/sec
+🔹 CONSUME [Consumer-3] Processed 24,000 | Total: 95,905 | Rate: 1786.89 msg/sec
+🔹 CONSUME [Consumer-1] Processed 24,000 | Total: 95,973 | Rate: 1786.95 msg/sec
+🔹 CONSUME [Consumer-2] Processed 24,000 | Total: 96,029 | Rate: 1786.97 msg/sec
+🔹 CONSUME [Consumer-4] Processed 24,000 | Total: 96,090 | Rate: 1786.78 msg/sec
+Progress: 97,001/100,000 | Rate: 1786.04 msg/sec
+Progress: 98,891/100,000 | Rate: 1787.88 msg/sec
+🔹 CONSUME [Consumer-3] Processed 25,000 | Total: 99,927 | Rate: 1787.59 msg/sec
+🔹 CONSUME [Consumer-1] Processed 25,000 | Total: 99,951 | Rate: 1787.52 msg/sec
+Progress: 100,000/100,000 | Rate: 1775.67 msg/sec
+🔍 Checking queue is completely empty...
+✅ Queue is completely empty!
+
+=== ผลลัพธ์ RabbitMQ Consumer Performance ===
+เวลาที่ใช้: 56.33 วินาที
+ข้อความที่ประมวลผล: 100,000
+ประสิทธิภาพ Consumer: 1775.15 msg/sec
+
+=== รายละเอียดแต่ละ Consumer ===
+Consumer-4: 24,980 messages
+Consumer-1: 25,012 messages
+Consumer-3: 25,018 messages
+Consumer-2: 24,990 messages
+
+ผลลัพธ์บันทึกที่: rabbitmq_consumer_0.1kb_results.json
+--- All consumers stopped ---
+(venv) imaikungki@imaikungkis-MacBook-Pro rabbitMQ % 
