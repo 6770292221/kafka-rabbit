@@ -1,0 +1,16 @@
+{
+  "broker": "RabbitMQ",
+  "test_type": "Consumer",
+  "duration": 6.020763158798218,
+  "consumer_throughput_msg_per_sec": 16609.19012465533,
+  "message_size_kb": 1.0,
+  "total_messages_processed": 100000,
+  "num_consumers": 4,
+  "worker_breakdown": {
+    "Consumer-2": 24972,
+    "Consumer-4": 25009,
+    "Consumer-3": 24992,
+    "Consumer-1": 25027
+  },
+  "timestamp": 1758777291.331863
+}

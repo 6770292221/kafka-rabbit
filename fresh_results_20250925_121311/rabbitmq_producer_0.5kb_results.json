@@ -1,0 +1,11 @@
+{
+  "broker": "RabbitMQ",
+  "test_type": "Producer",
+  "duration": 2.677424907684326,
+  "throughput_msg_per_sec": 37349.32012957511,
+  "throughput_mb_per_sec": 18.2369727195191,
+  "message_size_kb": 0.5,
+  "total_messages": 100000,
+  "total_size_mb": 48.828125,
+  "timestamp": 1758777249.2098439
+}

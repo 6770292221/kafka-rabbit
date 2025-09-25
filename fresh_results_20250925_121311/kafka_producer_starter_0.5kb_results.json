@@ -1,0 +1,12 @@
+{
+  "broker": "Kafka",
+  "test_type": "Producer",
+  "version": "starter_code_based",
+  "duration": 6.865407943725586,
+  "throughput_msg_per_sec": 14565.776836523126,
+  "throughput_mb_per_sec": 7.112195720958558,
+  "message_size_kb": 0.5,
+  "total_messages": 100000,
+  "total_size_mb": 48.828125,
+  "timestamp": 1758777447.1895978
+}

@@ -50,9 +50,8 @@ def worker_process(worker_id, message_size):
                     processed_count[worker_id] += 1
                     total_processed += 1
 
-                # จำลองการประมวลผล (อาจจะมีบางงานที่ต้องทำ)
-                # เพื่อให้เหมือนสถานการณ์จริง ให้ sleep เล็กน้อย
-                time.sleep(0.001)  # 1ms processing time
+                # ลดเวลาการประมวลผลลงเหลือ 0.1ms เพื่อเพิ่ม throughput
+                time.sleep(0.0001)  # 0.1ms processing time
 
                 # แสดงความคืบหน้าทุก 1000 ข้อความ
                 if processed_count[worker_id] % 1000 == 0:
@@ -69,8 +68,8 @@ def worker_process(worker_id, message_size):
                 # ปฏิเสธข้อความและไม่ requeue
                 ch.basic_nack(delivery_tag=method.delivery_tag, requeue=False)
 
-        # กำหนดให้ worker รับข้อความทีละ 1 ข้อความ (fair dispatch)
-        channel.basic_qos(prefetch_count=1)
+        # เพิ่ม prefetch count เพื่อให้ consumer รับข้อความได้มากขึ้น
+        channel.basic_qos(prefetch_count=10)
 
         # เริ่มรับข้อความ
         channel.basic_consume(queue=queue_name, on_message_callback=callback)
